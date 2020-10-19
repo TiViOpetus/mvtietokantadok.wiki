@@ -245,5 +245,32 @@ Warning    IsFirewallEnabled                The Windows Firewall is enabled. Mak
 
 Rules report file:               C:\Program Files\Microsoft SQL Server\150\Setup Bootstrap\Log\20201005_140002\SystemConfigurationCheck_Report.htm
 ```
+## Palomuurisäännöt
 
+```
+Name                  : {98E2ADBD-55D3-4399-B643-1B84C587484A}
+DisplayName           : SQL Server
+Description           : Sallitaan yhteydet SQL Serveriin TCP-portti 1433
+DisplayGroup          : 
+Group                 : 
+Enabled               : True
+Profile               : Domain
+Platform              : {}
+	
 
+Action                : Allow
+LocalPort               : 1433
+Protocol                : TCP
+RemotePort              : Any
+
+## Palveluiden käyttäjätunnukset
+```
+Name	Type	Description	
+SQL Agent	User		
+SQL Analysis Service	User		
+SQL Database Engine	User		
+SQL Integration Services	User		
+SQL Reporting Service	User		
+SQLServices	Security Group - Global	SQL Server -palveluiden käyttöoikeusryhmä	
+```	
+	
